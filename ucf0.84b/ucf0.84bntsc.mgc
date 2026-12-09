@@ -1,7 +1,7 @@
-UCF v0.84 MGC SCRIPT
+UCF v0.84b MGC SCRIPT
 
 Usage (requires Python 3.10 or higher):
-python melee_gci_compiler.py -o ucf0.84/ucf0.84ntsc.gci ucf0.84/ucf0.84ntsc.mgc
+python melee_gci_compiler.py -o ucf0.84b/ucf0.84bntsc.gci ucf0.84b/ucf0.84bntsc.mgc
 
 Welcome to this example MGC script. This script compiles a save file containing
 the UCF codeset. You can find more information on each of the script components
@@ -41,16 +41,37 @@ The save file has three main components:
 # v1.02 Gecko codeset
 !loc 80465000
 !src "ucf_data/ntsc1.02/gecko_codeset_start_general_codes.mgc"
+!src "ucf_data/ntsc1.02/disable_freeze_glitch.mgc"
+!src "ucf_data/ntsc1.02/optional_codes.mgc"
 !src "ucf_data/ntsc1.02/neutral_start.mgc"
+!src "ucf_data/ntsc1.02/ledge_grab_limit.mgc"
 !src "ucf_data/ntsc1.02/disable_wobbling.mgc"
 !src "ucf_data/ntsc1.02/polling_drift_fix.mgc"
-!src "ucf_data/ntsc1.02/ucf0.84.mgc"
+!src "ucf_data/ntsc1.02/ucf0.84b.mgc"
 !src "ucf_data/ntsc1.02/gecko_codeset_end.mgc"
 
 # v1.01 Gecko codeset
-!loc 8045e6e0
-!src "ucf_data/ntsc1.01/codeset_v101.mgc"
+!loc 80462000
+!src "ucf_data/ntsc1.01/gecko_codeset_start_general_codes.mgc"
+!src "ucf_data/ntsc1.01/disable_freeze_glitch.mgc"
+!src "ucf_data/ntsc1.01/optional_codes.mgc"
+!src "ucf_data/ntsc1.01/neutral_start.mgc"
+!src "ucf_data/ntsc1.01/ledge_grab_limit.mgc"
+!src "ucf_data/ntsc1.01/disable_wobbling.mgc"
+!src "ucf_data/ntsc1.01/polling_drift_fix.mgc"
+!src "ucf_data/ntsc1.01/ucf0.84b.mgc"
+!src "ucf_data/ntsc1.01/1.01_to_1.02.mgc"
+!src "ucf_data/ntsc1.01/gecko_codeset_end.mgc"
 
 # v1.00 Gecko codeset
 !loc 80468c64
-!src "ucf_data/ntsc1.00/codeset_v100.mgc"
+!src "ucf_data/ntsc1.00/gecko_codeset_start_general_codes.mgc"
+!src "ucf_data/ntsc1.00/disable_freeze_glitch.mgc"
+!src "ucf_data/ntsc1.00/optional_codes.mgc"
+!src "ucf_data/ntsc1.00/neutral_start.mgc"
+!src "ucf_data/ntsc1.00/ledge_grab_limit.mgc"
+!src "ucf_data/ntsc1.00/disable_wobbling.mgc"
+!src "ucf_data/ntsc1.00/polling_drift_fix.mgc"
+!src "ucf_data/ntsc1.00/ucf0.84b.mgc"
+!src "ucf_data/ntsc1.00/1.00_to_1.02.mgc"
+!src "ucf_data/ntsc1.00/gecko_codeset_end.mgc"

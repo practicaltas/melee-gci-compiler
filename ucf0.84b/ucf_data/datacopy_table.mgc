@@ -77,9 +77,9 @@ Format:
 00000ba8
 
 # Gecko codeset
-8045da00
+80461320
 817f4000
-000010d8
+00003000
 
 # Default tournament settings
 80460b50
@@ -112,7 +112,7 @@ Format:
 # Gecko codeset
 80466c9c
 817f4000
-000010d8
+00001e98
 
 # Default tournament settings
 8045f868
