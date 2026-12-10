@@ -1,4 +1,4 @@
-# UCF 0.84 Codeset for Melee vPAL
+# UCF 0.84b Codeset for Melee vPAL
 
 # Gecko codeset header
 00d0c0de 00d0c0de
@@ -26,10 +26,22 @@ BB210084 806D8858
 618C0CF8 7D8903A6
 4E800421 00000000
 
+# Tournament Melee loads VS instead (mandatory if you don't want to change the data table)
+0422F4A4 38000002
+
 # General [Achilles, Dan Salvato, Magus, UnclePunch, Zauron, donny2112, moester_]
 041C1580 38600002 #External/Boot to CSS/Boot To CSS.asm
-0444CD28 FFFFFFFF #Unlock All Characters and Stages
-0444CD30 FFFFFFFF
+0415F63C 38600001 #Unlock All Characters and Stages [Datel]
+0415F580 38600001
+041654E4 38600001
+041652C4 38600001
+0415F5F0 38600001
+0415F5B8 38600001
+04172C50 38600000
+04165028 38600001
+04164EB8 38600001
+04305318 38600063
+04304EFC 38600001
 0415E0F0 4E800020 #Disable Special Messages [Most, moester_]
 0415E128 4E800020 #Disable Trophy Messages [Achilles, moester_]
 0416BE50 60000000 #C-Stick in Single Player [Zauron]
@@ -47,14 +59,14 @@ BB210084 806D8858
 042622DC 60000000 #External/Closing CSS Door Preserves Nametag/On Window Close/Skip isUsingNametag Bool Reset.asm
 04260D9C 38C00003 #External/Unplugging Closes CSS Door/Unplugging Closes CSS Door.asm
 
-# Tournament safety codes [Fizzi, moester_]
+# Tournament safety codes [Fizzi, moester_, PracticalTAS]
 # Codes to ensure integrity of tournament matches
 C2231854 00000004 #External/FixedDamageRatio/SkipInputHandling.asm
 2C050003 40820014
 3D808023 618C1A64
 7D8903A6 4E800420
 28050005 00000000
-C2167570 00000005 #External/PreventPauseSoftLocks/ForcePauseOn.asm
+C2168910 00000005 #External/PreventPauseSoftLocks/ForcePauseOn.asm
 881E0002 2C000001
 40820018 881E0004
 2C000004 4181000C

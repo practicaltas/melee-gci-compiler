@@ -1,0 +1,79 @@
+# UCF 0.84b Codeset for Melee v1.00
+
+# Gecko codeset header
+00D0C0DE 00D0C0DE
+
+# If Codes Not Written
+22000034 817F4000
+
+# Permanently disable saving/loading if card unplugged (mandatory)
+0401C5B8 38000004
+0401C5BC 901F0008
+
+# Prevent Game Data Re-initialization (mandatory)
+041A34EC 60000000
+
+# Set ArenaHi to 817f4000 (extremely mandatory)
+04000034 817F4000
+
+# Apply Deflicker and Volume Settings on Title Screen (recommended) [PracticalTAS]
+C21A14C8 00000007
+806D8840 88631CBD
+3D808015 618CED24
+7D8903A6 4E800421
+BB21007C 806D8840
+88631CBC 3D808015
+618CFAB8 7D8903A6
+4E800421 00000000
+
+# Tournament Melee loads VS instead (mandatory if you don't want to change the data table) [PracticalTAS]
+0422C340 38000002
+
+# General [Achilles, Dan Salvato, Magus, UnclePunch, Zauron, Datel, donny2112]
+041BEBB4 38600002 #External/Boot to CSS/Boot To CSS.asm
+0415E41C 38600001 #Unlock All Characters and Stages [Datel, PracticalTAS]
+0415E360 38600001
+0416430C 38600001
+041640EC 38600001
+0415E3D0 38600001
+0415E398 38600001
+0415CFB4 38600001
+0415D024 38600001
+04171874 38600000
+04172D0C 38600000
+04163E50 38600001
+04163CE0 38600001
+04303070 38600063
+04302C54 38600001
+0415CF98 4E800020 #Disable Special Messages [Most, PracticalTAS]
+0415CFD0 4E800020 #Disable Trophy Messages [Achilles, PracticalTAS]
+0416AB64 60000000 #C-Stick in Single Player [Zauron]
+04262E98 38000001 #Faster CSS Load [UnclePunch, PracticalTAS]
+043959B4 4800020C #Print OSReport on Crash [UnclePunch]
+
+#Tournament Settings Post-Boot [Altimor]
+04459F48 00340102 # Stock mode [Altimor, PracticalTAS]
+04459F4C 04000A00 # 4 stocks
+04459F50 08010100 # 8 minutes
+0445A3A8 FF000000 # No items
+0445A3B8 00000000 # Rumble off
+0445A3C0 E70000B0 # Legal stages
+
+# Stealth tournament codes [Achilles, UnclePunch]
+04260810 60000000 #External/Closing CSS Door Preserves Nametag/On Window Close/Skip Nametag ID Reset.asm
+04260824 60000000 #External/Closing CSS Door Preserves Nametag/On Window Close/Skip isUsingNametag Bool Reset.asm
+0425F2F0 38C00003 #External/Unplugging Closes CSS Door/Unplugging Closes CSS Door.asm
+
+# Tournament safety codes [Fizzi, PracticalTAS]
+# Codes to ensure integrity of tournament matches
+C222E660 00000004 #External/FixedDamageRatio/SkipInputHandling.asm
+2C050003 40820014
+3D808022 618CE870
+7D8903A6 4E800420
+28050005 00000000
+C2167654 00000005 #External/PreventPauseSoftLocks/ForcePauseOn.asm
+881E0002 2C000001
+40820018 881E0004
+2C000004 4181000C
+881E000A 48000008
+38000001 00000000
