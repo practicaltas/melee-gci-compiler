@@ -38,11 +38,6 @@ Format:
 803bac3c
 0000000c
 
-# Gecko codehandler
-80460c64
-801910e0
-00000ba8
-
 # Gecko codeset
 80465000
 817f4000
@@ -71,11 +66,6 @@ Format:
 803b9f3c
 0000000c
 
-# Gecko codehandler
-8045ff84
-80190a94
-00000ba8
-
 # Gecko codeset
 80461320
 817f4000
@@ -103,11 +93,6 @@ Format:
 8045f85c
 803b8d7c
 0000000c
-
-# Gecko codehandler
-8045ec9c
-801901e0
-00000ba8
 
 # Gecko codeset
 80466c9c

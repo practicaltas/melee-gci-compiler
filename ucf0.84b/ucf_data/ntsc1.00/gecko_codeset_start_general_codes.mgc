@@ -26,9 +26,6 @@ BB21007C 806D8840
 618CFAB8 7D8903A6
 4E800421 00000000
 
-# Tournament Melee loads VS instead (mandatory if you don't want to change the data table) [PracticalTAS]
-0422C340 38000002
-
 # General [Achilles, Dan Salvato, Magus, UnclePunch, Zauron, Datel, donny2112]
 041BEBB4 38600002 #External/Boot to CSS/Boot To CSS.asm
 0415E41C 38600001 #Unlock All Characters and Stages [Datel, PracticalTAS]
